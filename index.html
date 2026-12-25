@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chetan Patil, data and BI analyst</title>
+<meta name="description" content="Portfolio of Chetan Patil, data and BI analyst in Nuremberg, Germany. Projects with SQL, Python, Snowflake, AI agents, Tableau, Power BI and machine learning."><meta name="theme-color" content="#07262b">
+<meta property="og:title" content="Chetan Patil, data and BI analyst"><meta property="og:description" content="Portfolio of Chetan Patil, data and BI analyst in Nuremberg, Germany. Projects with SQL, Python, Snowflake, AI agents, Tableau, Power BI and machine learning."><meta property="og:type" content="website"><meta property="og:url" content="https://chetan41151.github.io/"><meta property="og:image" content="https://chetan41151.github.io/preview.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg">
+<style>
+@font-face{font-family:Carlito;src:url(fonts/carlito-regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Carlito;src:url(fonts/carlito-bold.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{color-scheme:dark;--bg:#07262b;--panel:#0c343a;--line:#25585f;--ink:#f4efe2;--soft:#adc4c3;--blue:#63c5ca;--gold:#ffc845;--paper:#f4efe2;--bar:56px;--side:max(24px,5vw)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.5 Carlito,Calibri,"Segoe UI",sans-serif;font-variant-ligatures:no-common-ligatures}
+h1,h2,h3,p,ul,ol,dl,dd,table{margin:0;padding:0}ul{list-style:none}img,canvas{display:block}
+h1,h2,h3{text-wrap:balance;line-height:1.05;letter-spacing:-.015em}p{text-wrap:pretty}
+a{color:var(--gold);text-underline-offset:4px}
+:is(a,button,summary):focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+button{font:inherit;cursor:pointer}
+.bar{position:sticky;top:0;z-index:5;height:var(--bar);display:flex;align-items:center;justify-content:space-between;gap:20px;padding:0 var(--side);background:var(--bg)}
+.bar a{color:var(--ink);text-decoration:none;font-weight:700;padding:12px 0}.bar a:hover{color:var(--gold)}.bar nav{display:flex;gap:28px}
+
+.story{display:grid;grid-template-columns:minmax(0,1fr)}
+.stage{grid-area:1/1/3/2;position:sticky;top:calc(var(--bar) - 1px);height:calc(100vh - var(--bar) + 1px);align-self:start;overflow:hidden}
+.stage canvas{position:absolute;inset:0;width:100%;height:100%}
+.unit{position:absolute;right:var(--side);bottom:18px;left:46%;display:flex;flex-wrap:wrap;gap:2px 22px;font-size:16px;line-height:1.35;color:var(--soft);transition:opacity .3s}
+.unit b{color:var(--ink);font-size:19px}.unit i{display:inline-block;width:11px;height:11px;border-radius:50%;background:var(--blue);margin-right:7px}.unit i.g{background:var(--gold)}.unit i.o{background:none;border:2.5px solid var(--gold)}
+.tip{position:absolute;pointer-events:none;background:var(--paper);color:#07262b;font-size:16px;line-height:1.3;padding:6px 11px;border-radius:6px;max-width:230px;opacity:0;transition:opacity .12s}
+.hero{grid-area:1/1;min-height:calc(100vh - var(--bar));padding:0 var(--side) 24px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,46vw);align-items:center;pointer-events:none;position:relative}
+.hero>*{pointer-events:auto}
+h1{font-size:clamp(60px,10.4vw,176px);line-height:.84;letter-spacing:-.045em}
+.role{font-size:clamp(23px,2.1vw,32px);font-weight:700;color:var(--gold);margin-top:22px;line-height:1.2}
+.lead{max-width:27em;margin-top:12px}
+.links{display:flex;flex-wrap:wrap;gap:4px 26px;margin-top:16px}.links a{font-weight:700;padding:9px 0}
+.hero img{width:clamp(170px,17vw,250px);height:auto;border-radius:12px;justify-self:center;pointer-events:none}
+.cue{position:absolute;left:var(--side);bottom:20px;color:var(--soft);font-size:17px}
+.steps{grid-area:2/1;pointer-events:none}
+.step{min-height:calc(100vh - var(--bar));width:min(37vw,560px);margin-left:var(--side);display:flex;flex-direction:column;justify-content:center;padding:40px 0;scroll-margin-top:var(--bar)}
+.step>*{pointer-events:auto}
+.step h2{font-size:clamp(31px,3.1vw,50px);margin-bottom:12px}.step p+p{margin-top:12px}
+.when,.used{color:var(--soft);font-size:17px}.step .when{margin-bottom:12px}.step p.used{margin-top:16px}
+.go{align-self:flex-start;font-weight:700;padding:10px 0}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.tabs button{min-height:44px;padding:6px 16px;font-size:17px;font-weight:700;border-radius:6px;border:2px solid var(--line);background:none;color:var(--ink)}
+.tabs button:hover{border-color:var(--gold)}.tabs button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#07262b}
+details{margin-top:12px;font-size:17px}summary{cursor:pointer;padding:8px 0;font-weight:700}
+details div{max-height:300px;overflow:auto;background:var(--panel);border-radius:8px;padding:6px 14px}
+details table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}details :is(td,th){text-align:right;padding:3px 0}details :is(td,th):first-child{text-align:left}
+.pub{border-top:1px solid var(--line);margin-top:14px;padding-top:12px;font-size:17px}
+
+.in{padding-inline:var(--side)}
+section>.in>h2{font-size:clamp(40px,5.6vw,84px);letter-spacing:-.035em;line-height:.95}
+.more{padding:88px 0}.more .two{display:grid;grid-template-columns:repeat(3,1fr);gap:36px 56px;margin-top:36px}.more h3{font-size:28px;margin-bottom:8px}.more p+p{margin-top:8px}.more .go{display:inline-block}
+.ask{background:var(--paper);color:#07262b;padding:88px 0;color-scheme:light}
+.ask .in>p{max-width:36em;margin-top:16px}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin:28px 0}
+.chips button{min-height:44px;padding:6px 15px;border-radius:6px;border:2px solid #07262b;background:none;color:#07262b;font-weight:700}
+.chips button:hover{background:#dfe7e0}.chips button[aria-pressed=true]{background:#07262b;color:var(--gold)}
+.db{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.5fr);border-radius:12px;overflow:hidden;background:#fff}
+.db pre{margin:0;padding:30px;background:#07262b;color:var(--ink);font:17px/1.75 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre-wrap}
+.db pre b{color:var(--blue);font-weight:400}.db pre em{color:var(--gold);font-style:normal}
+.rows{padding:16px 30px 22px;min-height:290px}
+.rows li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 20px;padding:11px 0;border-bottom:1px solid #d9ddd3;animation:in .35s backwards}
+.rows li b{line-height:1.3}.rows li span{color:#48615f;font-size:17px}.rows a{color:#07262b;font-weight:700}.rows p{color:#48615f;font-size:17px;padding-top:12px}
+@keyframes in{from{opacity:0;transform:translateX(-12px)}}
+.time{padding:88px 0}
+.axis,.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:0 48px}
+.axis{margin-top:32px;color:var(--soft);font-size:16px}.axis div,.track{grid-column:2;position:relative}.axis div{height:26px}.axis span{position:absolute}
+.track{background:repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px 12.5%)}
+.row{border-top:1px solid var(--line)}.row>div:first-child{padding:20px 0 24px}
+.row h3{font-size:25px}.row p{color:var(--soft)}.row ul{margin-top:8px}.row li{padding-left:18px;position:relative}.row li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;border-radius:50%;background:var(--c)}
+.track i{position:absolute;top:24px;height:30px;border-radius:5px;background:var(--c)}
+.track time{position:absolute;top:58px;background:var(--bg);padding:2px 5px 2px 0;font-size:16px;font-weight:700;white-space:nowrap}
+.w{--c:var(--gold)}.s{--c:var(--blue)}
+.lang{margin-top:28px;font-size:19px}
+footer{background:var(--gold);color:#07262b;padding:80px 0}footer h2{font-size:clamp(48px,8.5vw,132px)!important}footer p{margin-top:16px;max-width:36em}footer a{color:#07262b;font-size:21px}
+
+@media(max-width:899px){
+:root{--bar:50px;--side:20px}body{font-size:18px}
+.bar>a{display:none}.bar nav{gap:0;justify-content:space-between;width:100%}
+.story{grid-template-rows:auto 52vh auto;grid-template-rows:auto 52svh auto}
+.hero{grid-area:1/1;grid-template-columns:minmax(0,1fr);min-height:0;padding-block:14px 26px}.hero img{order:-1;justify-self:start;width:128px;margin-bottom:18px}h1{font-size:clamp(60px,21vw,120px)}.cue{position:static;margin-top:10px}
+.stage{grid-area:2/1/4/2;height:52vh;height:52svh;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+.unit{left:20px;right:20px;bottom:8px;font-size:14.5px;gap:0 14px}.unit b{font-size:16px}
+.steps{grid-area:3/1}.step{width:auto;margin:0;padding:26px 20px 56px;min-height:78vh;justify-content:flex-start;scroll-margin-top:calc(52vh + var(--bar))}
+.more,.ask,.time,footer{padding-block:72px 56px}.more .two,.db{grid-template-columns:minmax(0,1fr)}.db pre{padding:20px;font-size:15.5px}.rows{padding:8px 20px 18px;min-height:0}.rows li{grid-template-columns:minmax(0,1fr)}
+.axis,.row{grid-template-columns:minmax(0,1fr)}.axis div,.track{grid-column:1}.track{order:-1;height:86px}.row>div:first-child{padding:12px 0 24px}.axis span:nth-child(even){display:none}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rows li{animation:none}}
+</style></head>
+<body>
+<div class="bar"><a href="#top">Chetan Patil</a><nav aria-label="Sections"><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav></div>
+<main id="top">
+<div class="story">
+<div class="stage" id="stage"><canvas id="cv" role="img" aria-label="Animated dots that build the charts for each project"></canvas><p class="unit" id="unit"></p><div class="tip" id="tip"></div></div>
+<header class="hero" data-scene="cloud"><div><h1>Chetan Patil</h1><p class="role">Data and BI analyst in Nuremberg</p>
+<p class="lead">I turn messy data into clear answers. I automate repeated work with Python, Snowflake and AI agents, and build dashboards in Tableau and Power BI.</p>
+<p class="links"><a href="mailto:chetan.patil4151@gmail.com">Email me</a><a href="https://www.linkedin.com/in/chetan-patil-2664bb216">LinkedIn</a><a href="https://github.com/chetan41151">GitHub</a></p></div>
+<img id="face" src="photo.jpg" width="259" height="333" alt="Portrait of Chetan Patil">
+<p class="cue">Scroll down: the same 408 dots build every project chart.</p></header>
+<div class="steps">
+
+<article class="step" id="projects" data-scene="lost"><h2>Thousands of accounts had no parent company</h2>
+<p class="when">AI automation at Omterra (formerly Siemens Energy), 2026</p>
+<p>Customer accounts that belong together should be linked to one parent company in Salesforce. Thousands of them were not. My Snowflake script finds these accounts.</p></article>
+
+<article class="step" data-scene="found"><h2>So I built an AI agent that researches them</h2>
+<p>A Power Automate flow sends each account to an agent that I built in Microsoft Copilot Studio. The agent researches the company and answers in a fixed JSON format.</p>
+<p>So the ultimate parent company, website and revenue go into the right Excel columns. People make the changes in Salesforce, not the AI.</p>
+<p class="used">Snowflake, Power Automate, Copilot Studio, JSON, Excel</p></article>
+
+<article class="step" data-scene="logos"><h2>A web scraper with a 94% success rate</h2>
+<p class="when">Python automation at Omterra (formerly Siemens Energy), 2025</p>
+<p>Thousands of customer accounts needed a logo. My script visits each official website and searches in three steps: first an image called “logo”, then the largest image, then the website icon.</p>
+<p>If a website fails, the script saves the reason and continues. A Snowflake script then adds the logos to the right Salesforce accounts.</p>
+<p class="used">Python, BeautifulSoup, Selenium, pandas, Snowflake</p></article>
+
+<article class="step" id="thesis" data-scene="rank"><h2>Which companies have the strongest reasons to avoid CO₂?</h2>
+<p class="when">Master's thesis at FAU with Siemens Mobility, 2026</p>
+<p>Companies are usually ranked by how much CO₂ they emit. I built a score that looks at what climate change could cost them, with 25 indicators per company: first for 25 companies, later for 15 more.</p>
+<p><b>Result for the first 25:</b> all 9 insurers move up, and 15 of the 16 emitters move down.</p>
+<div class="tabs" id="tabs"><button type="button" data-v="rank" aria-pressed="true">Rank change</button><button type="button" data-v="score" aria-pressed="false">Score</button><button type="button" data-v="fit" aria-pressed="false">Model check</button></div>
+<details><summary>Limits of the result, and all numbers</summary><p>A regression model reproduces the score closely (R² = 0.933, leave-one-out cross-validation). I built the score myself, so this does not prove how companies really invest. The sample is small and was not chosen at random. The numbers here are the updated ones from the research paper.</p><div id="tbl"></div></details>
+<p class="pub"><b>Research paper with this work, accepted for presentation at MedCON–ESTATE 2027 (Cosenza, Italy, March 2027):</b> Schmidt, A., Albayrak, B., <b>Patil, C.</b>, Dörr, T., &amp; Schnieder, L. <cite>From Climate Exposure to Financeable Action: Connecting Stakeholder Assessment and Financing Mechanisms for Rail Decarbonisation.</cite> My contribution: the stakeholder assessment.</p></article>
+
+<article class="step" data-scene="engines"><h2>Which engine will fail next?</h2>
+<p class="when">Machine learning project, 2026</p>
+<p>My model reads sensor data and estimates how long each engine will still run. On 100 new engines it found 22 of the 25 that were close to failure, with only one false alarm.</p>
+<p>On the dashed line, the prediction is exactly right. The engine data is simulated and comes from NASA (C-MAPSS).</p>
+<p class="used">Python, scikit-learn, random forest (test R² = 0.838, remaining life limited to 125 cycles)</p>
+<a class="go" href="https://github.com/chetan41151/industrial-predictive-maintenance">Code on GitHub</a></article>
+
+<article class="step" data-scene="points"><h2>Three states have 56% of all public charging points</h2>
+<p class="when">Data analysis project, 2026</p>
+<p>I cleaned the official register of 204,038 charging points for electric cars and analysed all 16 states and 401 districts. North Rhine-Westphalia, Bavaria and Baden-Württemberg are far ahead.</p></article>
+
+<article class="step" data-scene="fast"><h2>But more charging points do not mean faster charging</h2>
+<p>Saxony-Anhalt is small, but 43% of its charging points are fast. In Hamburg it is only 17%.</p>
+<p class="used">Python, DAX, Power BI data model, tests for data quality. Source: Bundesnetzagentur, register of 7 July 2026, CC BY 4.0, own analysis.</p>
+<a class="go" href="https://github.com/chetan41151/germany-ev-charging-analytics">Code on GitHub</a></article>
+</div></div>
+
+<section class="more"><div class="in"><h2>More projects</h2><div class="two">
+<article><h3>From a raw file to tables for BI tools</h3><p>A pipeline that checks raw data, loads it into a star schema and creates KPI tables. Tests run automatically with every change. The repository contains a small sample of the data.</p><p class="used">Python, SQL, DuckDB, dbt, Docker, GitHub Actions, 2026</p><a class="go" href="https://github.com/chetan41151/ev-mobility-data-platform">Code on GitHub</a></article>
+<article><h3>Where does an online shop lose its customers?</h3><p>A BigQuery query for Google Analytics 4 and a KPI model for conversion, revenue and channels. The dashboard uses synthetic demo data, so its figures are not real results.</p><p class="used">SQL, BigQuery, Python, TypeScript dashboard, 2025</p><a class="go" href="https://github.com/chetan41151/ga4-ecommerce-growth-analytics">Code on GitHub</a></article>
+<article><h3>How much heat can a small machine take?</h3><p>I simulated the nozzle of a desktop injection molding machine. With a 300 W heater it gets hotter than 600 °C, which is too hot. I also calculated that good insulation reduces the heat loss by 87%.</p><p class="used">ANSYS Workbench and Fluent, finite element analysis, 5-month project thesis at FAU, 2025</p></article>
+</div></div></section>
+
+<section class="ask" id="skills"><div class="in"><h2>Query my skills</h2><p>Choose a skill and see where I used it. The number shows how many jobs and projects you will find.</p>
+<div class="chips" id="chips"></div>
+<div class="db"><pre id="sql"></pre><div class="rows" id="rows" aria-live="polite"></div></div>
+<p class="lang"><b>Languages:</b> English fluent (C1), German A2 and improving</p></div></section>
+
+<section class="time" id="experience"><div class="in"><h2>Experience and education</h2>
+<div class="axis" aria-hidden="true"><div id="years"></div></div><div id="career"></div></div></section>
+
+<footer id="contact"><section><div class="in"><h2>Let's talk</h2><p>I am open to full-time roles in data analysis, business intelligence and data science, anywhere in Germany.</p><p class="links"><a href="mailto:chetan.patil4151@gmail.com">chetan.patil4151@gmail.com</a><a href="https://www.linkedin.com/in/chetan-patil-2664bb216">LinkedIn</a><a href="https://github.com/chetan41151">GitHub</a></p></div></section></footer>
+</main>
+<script>
+{
+// name, insurer (1) or emitter (0), rank change, score, model estimate
+const firms=[["Lloyd's of London",1,18,8.5,8.59],["Swiss Re",1,16,8.42,8.41],["Chubb",1,16,7.99,7.92],["Shell",0,-2,7.97,6.15],["BP",0,-1,7.84,8.12],["Munich Re",1,13,7.65,7.76],["AXA",1,10,7.56,7.38],["Zurich Insurance",1,12,7.56,7.47],["Hannover Re",1,10,7.3,7.45],["Allianz",1,10,7.3,7.1],["Bayer",0,3,7.02,5.35],["SCOR",1,7,6.92,7.12],["Volkswagen",0,-8,6.64,7.16],["Enel",0,-5,6.3,6.12],["BMW Group",0,-7,5.96,6.72],["Yara",0,-13,5.92,5.37],["BASF",0,-11,5.67,6.69],["Syngenta",0,-8,4.55,4.32],["Nutrien",0,-8,4.22,4.45],["CF Industries",0,-19,3.88,3.89],["Corteva",0,-9,3.8,3.06],["Mosaic",0,-15,3.67,3.66],["Deutsche Bahn",0,-10,1.13,1.45],["Microsoft",0,-8,0.88,1.02],["SAP",0,-10,0.0,0.36]];
+// abbreviation, name, column, row, charging points, fast share %, operators
+const states=[["NW","North Rhine-Westphalia",1,3,40241,26.76,2498],["BY","Bavaria",4,4,38930,27.45,2563],["BW","Baden-Württemberg",3,4,34782,19.02,1869],["NI","Lower Saxony",2,2,20041,34.14,1552],["HE","Hesse",2,3,15803,28.29,914],["SH","Schleswig-Holstein",2,1,7753,28.54,611],["RP","Rhineland-Palatinate",2,4,7741,41.43,715],["BE","Berlin",5,2,7343,17.84,195],["SN","Saxony",4,3,7004,35.59,603],["HH","Hamburg",3,1,5559,16.59,145],["BB","Brandenburg",4,2,4900,36.76,431],["TH","Thuringia",3,3,4155,42.45,344],["ST","Saxony-Anhalt",3,2,3655,43.26,356],["MV","Mecklenburg-West Pomerania",4,1,3043,39.57,324],["HB","Bremen",1,2,1569,23.58,105],["SL","Saarland",1,4,1519,33.71,166]];
+// actual remaining cycles, predicted remaining cycles, alert raised
+const engines=[[7,4.8,1],[8,6.7,1],[9,10.1,1],[11,10.4,1],[10,10.9,1],[8,11.4,1],[8,12.1,1],[16,12.9,1],[15,13.3,1],[10,16.3,1],[14,16.4,1],[20,17.3,1],[20,20.1,1],[19,20.7,1],[28,21.2,1],[21,21.8,1],[20,22.4,1],[38,24.5,1],[29,27.2,1],[26,32.8,1],[28,34.1,1],[28,36.6,1],[21,37.4,1],[47,42.0,0],[37,42.6,0],[34,43.5,0],[50,46.2,0],[69,51.8,0],[85,53.0,0],[48,53.3,0],[18,53.4,0],[54,54.8,0],[58,55.6,0],[50,55.7,0],[21,56.9,0],[55,65.9,0],[95,67.1,0],[114,67.9,0],[59,68.4,0],[126,70.3,0],[28,72.7,0],[59,73.2,0],[57,73.9,0],[50,77.0,0],[72,77.1,0],[82,80.1,0],[115,84.3,0],[103,84.6,0],[82,84.8,0],[90,88.4,0],[89,88.4,0],[100,88.9,0],[63,89.1,0],[96,89.9,0],[114,90.0,0],[93,90.4,0],[97,90.5,0],[66,90.5,0],[90,90.8,0],[124,94.4,0],[91,95.0,0],[97,95.2,0],[91,96.2,0],[87,96.3,0],[79,96.3,0],[95,97.2,0],[94,97.6,0],[77,98.6,0],[84,99.1,0],[113,100.8,0],[136,101.2,0],[119,102.5,0],[137,104.0,0],[118,104.3,0],[128,104.8,0],[131,104.9,0],[97,108.2,0],[115,112.6,0],[114,112.9,0],[135,114.9,0],[117,116.1,0],[113,116.4,0],[106,116.6,0],[137,118.2,0],[145,118.8,0],[107,119.0,0],[98,119.3,0],[137,119.5,0],[109,119.9,0],[92,119.9,0],[83,120.3,0],[111,120.8,0],[128,120.9,0],[116,120.9,0],[107,121.2,0],[121,121.7,0],[142,122.6,0],[112,124.0,0],[111,124.2,0],[118,124.3,0]];
+const $=id=>document.getElementById(id),N=408,TAU=Math.PI*2;
+const rng=a=>()=>{a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+const B=[99,197,202],G=[255,200,69],D=[52,112,119],INK='#f4efe2',SOFT='#adc4c3',LINE='#25585f';
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const stage=$('stage'),cv=$('cv'),g=cv.getContext('2d'),tip=$('tip');
+let W,H,R,mob,fs,hot=null,mouse=null;
+const text=(s,x,y,o={})=>{g.font=`${o.b?700:400} ${o.s||fs}px Carlito,Calibri,sans-serif`;g.textAlign=o.a||'left';g.textBaseline='middle';g.fillStyle=o.c||SOFT;g.fillText(s,x,y)};
+const line=(x1,y1,x2,y2,c=LINE,w=1,d=[])=>{g.beginPath();g.setLineDash(d);g.moveTo(x1,y1);g.lineTo(x2,y2);g.strokeStyle=c;g.lineWidth=w;g.stroke();g.setLineDash([])};
+const fill=(n,f)=>Array.from({length:N},(_,i)=>f(i%n,i));
+
+// accounts: 13 company groups, 64 accounts without a parent (illustration)
+const size=[52,44,38,33,30,27,25,22,20,18,14,12,9],add=[9,8,7,6,6,5,5,4,4,3,3,2,2];
+const groups=joined=>{const w=R.x1-R.x0,h=R.y1-R.y0,s=Math.sqrt(.36*w*h/(Math.PI*N)),r=rng(7),c=size.map((n,i)=>({x:R.x0+r()*w,y:R.y0+r()*h,r:s*Math.sqrt(n+add[i])+s*1.1}));
+for(let k=0;k<900;k++){c.forEach((a,i)=>c.forEach((b,j)=>{if(j<=i)return;let dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy)||1,o=a.r+b.r-d;if(o>0){dx/=d;dy/=d;a.x-=dx*o*.3;a.y-=dy*o*.3;b.x+=dx*o*.3;b.y+=dy*o*.3}}));c.forEach(a=>{a.x=Math.min(R.x1-a.r,Math.max(R.x0+a.r,a.x));a.y=Math.min(R.y1-a.r,Math.max(R.y0+a.r,a.y))})}
+const p=[],links=[],spot=(a,k)=>[a.x+Math.cos(k*2.39996)*s*Math.sqrt(k),a.y+Math.sin(k*2.39996)*s*Math.sqrt(k)];
+c.forEach((a,i)=>{for(let k=0;k<size[i];k++){const[x,y]=spot(a,k);p.push({x,y,r:k?s*.33:s*.62,c:B,t:k?'Account in a company group':'Parent company'})}});
+c.forEach((a,i)=>{for(let k=0;k<add[i];k++){if(joined){const[x,y]=spot(a,size[i]+k);links.push([a.x,a.y,x,y]);p.push({x,y,r:s*.36,c:G,t:'Parent company found'})}
+else{let x,y,n=0;do{x=R.x0+r()*w;y=R.y0+r()*h}while(n++<300&&c.some(q=>Math.hypot(q.x-x,q.y-y)<q.r-s*.4));p.push({x,y,r:s*.36,c:G,f:5,t:'No parent company'})}}});
+return{p,float:!joined,back:()=>links.forEach(l=>line(...l,'rgba(255,200,69,.55)',1.5)),unit:`<b>1 dot = 1 customer account</b><span><i class="g"></i>${joined?'parent company found':'no parent company'}</span><span>Illustration, not real company data</span>`}};
+
+const byScore=firms.map((f,i)=>i),rankS=firms.map(f=>1+firms.filter(q=>q[3]>f[3]).length);
+const byCO2=firms.map((f,i)=>i).sort((a,b)=>firms[a][2]+rankS[a]-firms[b][2]-rankS[b]||a-b);
+const sign=v=>(v>0?'+':'−')+Math.abs(v),col=f=>f[1]?G:B,rgba=(c,a)=>`rgba(${c},${a})`;
+const KEY='<span><i class="g"></i>insurers</span><span><i></i>emitters</span>';
+const axes=(m,step,xl,yl)=>{const l=mob?26:34,x=v=>R.x0+l+v/m*(R.x1-R.x0-l),y=v=>R.y1-(mob?34:46)-v/m*(R.y1-R.y0-(mob?34:46));
+return{x,y,back:()=>{for(let v=0;v<=m;v+=step){line(x(0),y(v),x(m),y(v));text(v,x(0)-9,y(v),{a:'right'});text(v,x(v),y(0)+17,{a:v===m?'right':'center'})}line(x(0),y(0),x(m),y(m),SOFT,1.5,[6,6]);text(yl,x(0)+8,y(m)+14,{c:INK,b:1});text(xl,x(m),y(0)-14,{a:'right',c:INK,b:1})}}};
+
+const scene={
+cloud(){const r=rng(3),q=!mob&&$('face').getBoundingClientRect(),o=stage.getBoundingClientRect(),h=!mob&&document.querySelector('.hero').getBoundingClientRect(),
+cx=mob?W/2:q.left+q.width/2-o.left,cy=mob?H/2:q.top+q.height/2-h.top,a=mob?0:q.width/2+13,b=mob?0:q.height/2+13,rx=mob?W*.46:Math.min(W-cx,W*.25)*.94,ry=mob?H*.4:H*.46;
+return{float:1,p:fill(N,()=>{let x,y;do{const t=r()*TAU,d=Math.pow(r(),mob?.6:.42);x=Math.cos(t)*d*rx;y=Math.sin(t)*d*ry}while(Math.abs(x)<a&&Math.abs(y)<b);const k=r();return{x:cx+x,y:cy+y,r:(mob?1.4:1.8)+Math.pow(r(),3)*(mob?5:8),c:k<.2?G:k<.72?B:D,f:4+r()*9}}),unit:mob?'<b>408 dots, no order yet</b>':''}},
+lost:()=>groups(0),found:()=>groups(1),
+logos(){const s=Math.min(R.x1-R.x0,R.y1-R.y0)*(mob?.98:.84)/10,x0=(R.x0+R.x1)/2-s*4.5,y0=(R.y0+R.y1)/2-s*4.5;
+return{p:fill(100,k=>({x:x0+k%10*s,y:y0+(k/10|0)*s,r:s*.33,c:k<94?B:G,h:k<94?0:1,t:k<94?'Logo found':'Not found: website blocked or built with JavaScript'})),unit:'<b>1 dot = 1% of the companies</b><span><i></i>logo found</span><span><i class="o"></i>not found</span>'}},
+rank(){const lx=R.x0+(mob?26:158),rx=R.x1-(mob?122:176),top=R.y0+(mob?22:34),s=(R.y1-top)/24,y=k=>top+k*s,pos=firms.map((f,i)=>[y(byCO2.indexOf(i)),y(i)]);
+return{p:fill(50,k=>{const i=k%25,f=firms[i];return{x:k<25?lx:rx,y:pos[i][+(k>=25)],r:mob?4:6,c:col(f),k:i,t:`<b>${f[0]}</b><br>${f[2]>0?'up':'down'} ${Math.abs(f[2])} places`}}),
+back:()=>{text(mob?'By CO₂':'Ranked by CO₂ emissions',mob?R.x0:lx,R.y0+2,{b:1,c:INK,a:mob?'left':'right'});text(mob?'By climate cost':'Ranked by climate cost',rx-(mob?8:0),R.y0+2,{b:1,c:INK});
+firms.forEach((f,i)=>{const on=hot==null||hot===i,c=on?1:.16;g.beginPath();g.moveTo(lx,pos[i][0]);g.bezierCurveTo((lx+rx)/2,pos[i][0],(lx+rx)/2,pos[i][1],rx,pos[i][1]);g.strokeStyle=rgba(col(f),hot===i?1:on?.6:.12);g.lineWidth=hot===i?4:2;g.stroke();
+g.globalAlpha*=c;if(!mob)text(f[0],lx-15,pos[i][0],{a:'right',c:SOFT});text(f[0],rx+(mob?9:15),pos[i][1],{c:INK});text(sign(f[2]),R.x1,pos[i][1],{a:'right',b:1,c:rgba(col(f),1)});g.globalAlpha/=c})},
+unit:`<b>1 dot = 1 company</b>${KEY}`}},
+score(){const l=R.x0+(mob?112:150),s=(R.y1-R.y0)/24.4,dx=Math.min(s*1.02,(R.x1-l-44)/17),q=[];firms.forEach((f,i)=>{const n=Math.round(f[3]*2);for(let k=0;k<n;k++)q.push({x:l+dx/2+k*dx,y:R.y0+i*s+4,r:Math.min(dx,s)*.4,c:col(f),t:`<b>${f[0]}</b><br>score ${f[3].toFixed(2)}`})});
+return{p:fill(q.length,k=>q[k]),back:()=>firms.forEach((f,i)=>{const y=R.y0+i*s+4;text(f[0],l-10,y,{a:'right',c:INK});text(f[3].toFixed(1),l+dx*Math.round(f[3]*2)+10,y,{b:1,c:INK})}),unit:`<b>1 dot = 0.5 points</b>${KEY}<span>Score from 0 to 10, compared within these 25 companies</span>`}},
+fit(){const a=axes(10,2,'My score','Model estimate');return{p:fill(25,k=>{const f=firms[k];return{x:a.x(f[3]),y:a.y(f[4]),r:mob?6:9,c:col(f),t:`<b>${f[0]}</b><br>score ${f[3].toFixed(2)}, model ${f[4].toFixed(2)}`}}),back:()=>{a.back();for(const n of['Shell','Bayer','SAP','Yara']){const f=firms.find(q=>q[0]===n);text(n,a.x(f[3])+(mob?10:15),a.y(f[4])+(n==='Shell'||n==='SAP'?0:mob?9:12),{c:INK})}},unit:`<b>1 dot = 1 company</b>${KEY}<span>Dashed line: model and score are the same</span>`}},
+engines(){const a=axes(150,50,'Actual cycles left','Predicted cycles left');return{p:fill(100,k=>{const[x,y,al]=engines[k],miss=x<=30&&!al;return{x:a.x(x),y:a.y(y),r:mob?4:6.5,c:al||miss?G:B,h:miss?1:0,t:`Predicted ${y} cycles<br>Actual ${x} cycles`}}),back:a.back,unit:'<b>1 dot = 1 engine</b><span><i class="g"></i>alert raised</span><span><i class="o"></i>missed (3)</span>'}},
+points:()=>germany(0),fast:()=>germany(1)};
+
+const germany=fast=>{const s=Math.min((R.x1-R.x0)/5,(R.y1-R.y0)/4),x0=(R.x0+R.x1)/2-s*2.5,y0=(R.y0+R.y1)/2-s*2,d=s*.9/10,q=[],raw=states.map(t=>t[4]/500),n=raw.map(Math.floor);
+raw.map((v,i)=>[v%1,i]).sort((a,b)=>b[0]-a[0]).slice(0,N-n.reduce((a,b)=>a+b)).forEach(v=>n[v[1]]++);
+states.forEach((t,i)=>{const tx=x0+(t[2]-1)*s+s*.05+d/2,ty=y0+(t[3]-1)*s+s*.95-d/2,y=Math.round(n[i]*t[5]/100);for(let k=0;k<n[i];k++)q.push({x:tx+k%10*d,y:ty-(k/10|0)*d,r:d*.38,c:fast&&k<y?G:B,t:`<b>${t[1]}</b><br>${t[4].toLocaleString('en-GB')} points, ${t[5].toFixed(0)}% fast`})});
+return{p:q,back:()=>states.forEach(t=>{const x=x0+(t[2]-1)*s,y=y0+(t[3]-1)*s;g.beginPath();g.roundRect(x+2,y+2,s-4,s-4,mob?5:9);g.fillStyle='#0c343a';g.fill();const f=mob?12:16;text(t[0],x+s*.07+2,y+f*.72+(mob?2:4),{b:1,c:INK,s:f});text(fast?t[5].toFixed(0)+'%':(t[4]/1000).toFixed(mob?0:1)+'k',x+s*.93-2,y+f*.72+(mob?2:4),{a:'right',s:f})}),unit:'<b>1 dot = 500 charging points</b>'+(fast?'<span><i class="g"></i>fast</span><span><i></i>normal</span>':'')}};
+
+const dots=[],wait=(r=>Array.from({length:N},()=>r()*380))(rng(11)),phase=(r=>Array.from({length:N},()=>r()*TAU))(rng(5));
+let now=null,name='',t0=-1e9,raf=0,seen=true;
+const ease=k=>k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2;
+const go=(n,jump)=>{if(n===name&&!jump)return;name=n;$('unit').innerHTML=scene[n]().unit||'';R.y1=H-Math.max(mob?46:74,$('unit').offsetHeight+(mob?26:40));const s=scene[n]();s.p.forEach((q,i)=>{const d=dots[i]||(dots[i]={x:q.x,y:q.y,r:q.r,c:q.c,h:q.h||0});d.a={x:d.x,y:d.y,r:d.r,c:d.c,h:d.h};d.q=q});now=s;hot=null;tip.style.opacity=0;t0=jump||still?-1e9:performance.now();cv.setAttribute('aria-label',$('unit').textContent||'408 dots in a loose cloud');wake()};
+const wake=()=>{if(!raf)raf=requestAnimationFrame(draw)};
+const draw=t=>{raf=0;const e=t-t0,busy=e<1300;g.clearRect(0,0,W,H);
+if(now.back){g.globalAlpha=Math.max(0,Math.min(1,(e-650)/450));if(g.globalAlpha>0)now.back();g.globalAlpha=1}
+dots.forEach((d,i)=>{const k=ease(Math.max(0,Math.min(1,(e-wait[i])/850))),a=d.a,q=d.q,m=(u,v)=>u+(v-u)*k;d.x=m(a.x,q.x);d.y=m(a.y,q.y);d.r=m(a.r,q.r);d.h=m(a.h,q.h||0);d.c=k===1?q.c:a.c.map((v,j)=>Math.round(m(v,q.c[j])));
+let x=d.x,y=d.y;if(q.f&&!still){x+=Math.sin(t/1700+phase[i])*q.f*k;y+=Math.cos(t/2100+phase[i]*1.7)*q.f*k;if(mouse&&name==='cloud'){const dx=x-mouse[0],dy=y-mouse[1],z=Math.hypot(dx,dy)||1;if(z<130){x+=dx/z*(130-z)*.5;y+=dy/z*(130-z)*.5}}}
+const dim=hot!=null&&q.k!==hot?.18:1;g.beginPath();g.arc(x,y,Math.max(.5,d.r-(d.h>.5?1.5:0)),0,TAU);if(d.h>.5){g.strokeStyle=rgba(d.c,dim);g.lineWidth=mob?2:3;g.stroke()}else{g.fillStyle=rgba(d.c,dim);g.fill()}});
+if(seen&&(busy||now.float&&!still))wake()};
+
+const fit=()=>{W=stage.clientWidth;H=stage.clientHeight;mob=innerWidth<900;fs=mob?12.5:15.5;const r=Math.min(2,devicePixelRatio||1);cv.width=W*r;cv.height=H*r;g.setTransform(r,0,0,r,0,0);const u=mob?46:74;R=mob?{x0:18,x1:W-18,y0:16,y1:H-u}:{x0:W*.46,x1:W-Math.max(24,W*.05),y0:26,y1:H-u}};
+const hit=e=>{const b=stage.getBoundingClientRect(),x=e.clientX-b.left,y=e.clientY-b.top;mouse=[x,y];if(!now)return;let best=null,bd=e.pointerType==='touch'?26:18;for(const d of dots)if(d.q.t){const z=Math.hypot(d.x-x,d.y-y);if(z<bd){bd=z;best=d}}
+const h=best&&best.q.k!=null?best.q.k:null;if(h!==hot){hot=h;wake()}if(best){tip.innerHTML=best.q.t;tip.style.opacity=1;const w=tip.offsetWidth;tip.style.left=Math.max(6,Math.min(W-w-6,best.x-w/2))+'px';tip.style.top=(best.y>74?best.y-tip.offsetHeight-14:best.y+16)+'px'}else tip.style.opacity=0};
+addEventListener('pointermove',hit,{passive:true});stage.addEventListener('pointerdown',hit);
+const steps=[...document.querySelectorAll('[data-scene]')];let active=steps[0];
+const pick=()=>{const l=innerWidth<900?innerHeight*.8:innerHeight*.55;let s=steps[0];for(const q of steps)if(q.getBoundingClientRect().top<l)s=q;if(s!==active||!now){active=s;go(s.dataset.scene)}seen=stage.getBoundingClientRect().bottom>0;if(seen)wake()};
+const all=()=>{fit();go(active.dataset.scene,true)};
+let lw=innerWidth;addEventListener('scroll',pick,{passive:true});addEventListener('resize',()=>{if(innerWidth!==lw||innerWidth>=900){lw=innerWidth;all()}});
+fit();pick();Promise.allSettled([document.fonts.load('16px Carlito'),document.fonts.load('700 16px Carlito')]).then(all);addEventListener('load',all);
+$('tabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;[...e.currentTarget.children].forEach(c=>c.setAttribute('aria-pressed',c===b));$('thesis').dataset.scene=b.dataset.v;active=$('thesis');go(b.dataset.v)};
+$('tbl').innerHTML='<table><tr><th>Company</th><th>Places</th><th>Score</th><th>Model</th></tr>'+firms.map(f=>`<tr><td>${f[0]}</td><td>${sign(f[2])}</td><td>${f[3].toFixed(2)}</td><td>${f[4].toFixed(2)}</td></tr>`).join('')+'</table>';
+
+// where each skill was used
+const gh='https://github.com/chetan41151/',work=[
+['AI agent for customer accounts','Omterra','2026',['Snowflake','Power Automate','Copilot Studio','Salesforce','Excel']],
+['Web scraper for company logos','Omterra','2025',['Python','Web scraping','Snowflake','Salesforce','Excel']],
+['Analysis of customer and key account data','Omterra','since 2025',['SQL','Python']],
+['Dashboards for key accounts','Omterra','since 2025',['Tableau']],
+['Better customer data','Omterra','since 2025',['Salesforce','SAP MDG']],
+["Master's thesis on CO₂ avoidance",'FAU with Siemens Mobility','2026',['Python','Machine learning']],
+['Engine failure prediction','Own project','2026',['Python','Machine learning'],'industrial-predictive-maintenance'],
+['Charging points in Germany','Own project','2026',['Python','Power BI','DAX'],'germany-ev-charging-analytics'],
+['Mobility data platform','Own project','2026',['Python','SQL','dbt','Docker'],'ev-mobility-data-platform'],
+['Online shop analysis','Own project','2025',['SQL','BigQuery','Python'],'ga4-ecommerce-growth-analytics'],
+['Simulation of an injection molding machine','FAU project thesis','2025',['ANSYS']],
+['Dashboards and regular KPI reports','iMocha','2022–2023',['Power BI']],
+['Automated Excel reports, 10+ hours saved per month','iMocha','2022–2023',['Excel','VBA']],
+['Analysis and models for engineering data','Tata Technologies','2022',['Python','Machine learning']]];
+const skills=['Python','SQL','Snowflake','Power BI','Tableau','Excel','VBA','DAX','Copilot Studio','Power Automate','Machine learning','Web scraping','Salesforce','SAP MDG','BigQuery','dbt','Docker','ANSYS'],uses=s=>work.filter(w=>w[3].includes(s));
+$('chips').innerHTML=skills.map(s=>`<button type="button" data-s="${s}">${s} ${uses(s).length}</button>`).join('');
+const ask=s=>{[...$('chips').children].forEach(c=>c.setAttribute('aria-pressed',c.dataset.s===s));const r=uses(s);$('sql').innerHTML=`<b>SELECT</b> project, place, year\n<b>FROM</b>   chetan_patil\n<b>WHERE</b>  skill = <em>'${s}'</em>;`;
+$('rows').innerHTML='<ul>'+r.map((w,i)=>`<li style="animation-delay:${i*55}ms"><b>${w[4]?`<a href="${gh+w[4]}">${w[0]}</a>`:w[0]}</b><span>${w[1]}, ${w[2]}</span></li>`).join('')+`</ul><p>${r.length} ${r.length===1?'row':'rows'}</p>`};
+$('chips').onclick=e=>{const b=e.target.closest('button');if(b)ask(b.dataset.s)};ask('Python');
+
+const Y=2019,pc=v=>(v-Y)/8*100;
+$('years').innerHTML=Array.from({length:8},(_,i)=>`<span style="left:${i*12.5}%">${Y+i}</span>`).join('');
+$('career').innerHTML=[
+['w','Working Student, Data Analysis & AI','Omterra (formerly Siemens Energy), Erlangen','07/2025 – today',2025.5,2027,['Analyse customer and key account data with SQL and Python','Build Tableau dashboards for key accounts','Build automations with Python, Snowflake, Power Automate and Copilot Studio']],
+['s',"Master's in Electromobility (ACES)",'FAU Erlangen-Nürnberg','04/2023 – today',2023.25,2027,['Specialisation in Artificial Intelligence and Autonomous Driving','Thesis and defence completed, final grade pending']],
+['w','Junior Data Analyst','iMocha, Pune, India','08/2022 – 03/2023',2022.583,2023.25,['Built Power BI dashboards and regular KPI reports','Automated Excel reports with VBA and saved 10+ hours of manual work per month']],
+['w','Machine Learning Engineer','Tata Technologies, Pune, India','01/2022 – 08/2022',2022,2022.667,['Worked with automotive engineering data in Python','Developed models that contributed to 20% shorter project timelines']],
+['s',"Bachelor's in Mechanical Engineering",'Savitribai Phule Pune University, India','08/2019 – 08/2022',2019.583,2022.667,[]]
+].map(r=>`<div class="row ${r[0]}"><div><h3>${r[1]}</h3><p>${r[2]}</p>${r[6].length?'<ul>'+r[6].map(b=>`<li>${b}</li>`).join('')+'</ul>':''}</div><div class="track"><i style="left:${pc(r[4])}%;width:${(r[5]-r[4])/8*100}%"></i><time style="${r[4]>2024?'right:0':`left:${pc(r[4])}%`}">${r[3]}</time></div></div>`).join('');
+}
+</script>
+</body></html>
